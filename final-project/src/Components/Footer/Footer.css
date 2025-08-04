@@ -1,0 +1,75 @@
+.footer {
+    background: #364555; 
+    padding: 2.5rem 5%; /* قللنا البادينج */
+    margin-top: 3rem; /* زودنا المسافة العلوية */
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+    font-size: 0.95rem; /* تصغير الخط العام للفوتر */
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* قللنا عرض الأعمدة */
+    gap: 2rem; /* قللنا الفراغات بين الأقسام */
+}
+
+.footer-section {
+    color: rgb(193, 201, 209); 
+    margin-top: 1rem;
+    font-size: 1rem; /* خط أصغر */
+    text-transform: uppercase;
+    letter-spacing: 0.5px; /* تقليل التباعد بين الحروف */
+}
+
+.footer-section p {
+    color: rgb(231, 231, 231);
+    font-size: 0.95rem;
+    text-transform: none;
+    margin-top: 0.5rem;
+}
+
+.footer-links {
+    list-style: none;
+    padding-left: 0;
+}
+
+.footer-links li {
+    margin-bottom: 0.6rem;
+}
+
+.footer-links a {
+    color: rgb(231, 231, 231); 
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+    color: rgb(138, 153, 169); 
+    padding-left: 4px; 
+}
+
+.copyright {
+    color: rgb(231, 231, 231);
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.9rem;
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: row; 
+    gap: 0.8rem;
+    margin-top: 1.2rem;
+    align-items: center; 
+}
+
+.social-icons a { 
+    color: #e9eeee;  
+    font-size: 1.3rem; /* أصغر شوية */
+    transition: transform 0.3s ease;
+}
+
+.social-icons a:hover {  
+    transform: translateY(-4px);
+    color: rgb(138, 153, 169); 
+}

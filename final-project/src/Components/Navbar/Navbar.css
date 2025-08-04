@@ -1,0 +1,41 @@
+.custom-navbar {
+  position: sticky;            
+  top: 0;                       
+  z-index: 1000;               
+  background-color: #364555;
+  padding: 15px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.custom-navbar .navbar-brand {
+  font-weight: bold;
+  color: rgb(231, 231, 231);
+  font-size: 24px;
+}
+
+.custom-navbar .nav-link {
+  color: rgb(231, 231, 231);
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+  color: rgb(138, 153, 169);
+}
+
+.cart-icon {
+  position: relative;
+  display: inline-block;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  font-size: 12px;
+  padding: 4px 7px;
+}
+
+.custom-navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgb(231,231,231)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
